@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barangay Information System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- FontAwesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="menu-toggle">
+    <i class="fa-solid fa-bars"></i>
+</div>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="top-logo">
+            <i class="fa-solid fa-house"></i>
+        </div>
+
+        <div class="profile-circle">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-user"></i>
+                <span>Residents</span>
+            </li>
+
+            <li>
+                <i class="fa-regular fa-calendar"></i>
+                <span>Events</span>
+            </li>
+
+            <li>
+                <i class="fa-regular fa-clipboard"></i>
+                <span>Blotter & Records</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-user"></i>
+                <span>Officials</span>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </li>
+
+        </ul>
+
+        <div class="admin-box">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+            <div>
+                <h4>Jhulz Lequin</h4>
+                <small>Admin</small>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <div class="header">
+
+            <div class="welcome">
+
+                <h1>Good Day, Jhulz!</h1>
+
+                <p>Welcome back to Barangay Information System</p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                    type="text"
+                    placeholder="Search anything">
+
+                </div>
+
+                <div class="header-icon">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+
+                <div class="header-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+        <div class="stats">
+
+            <div class="card">
+
+                <div class="card-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div>
+
+                    <p>Total Residents</p>
+
+                    <h2>2,670</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    <i class="fa-solid fa-house"></i>
+                </div>
+
+                <div>
+
+                    <p>Total Households</p>
+
+                    <h2>890</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    <i class="fa-regular fa-calendar"></i>
+                </div>
+
+                <div>
+
+                    <p>Total Events</p>
+
+                    <h2>15</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    <i class="fa-regular fa-clipboard"></i>
+                </div>
+
+                <div>
+
+                    <p>Blotter Records</p>
+
+                    <h2>125</h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTENT -->
+        <div class="content">
+
+            <!-- GRAPH -->
+            <div class="graph-section">
+
+                <div class="graph-title">
+
+                    Residents Overview
+
+                    <select>
+
+                        <option>This Month</option>
+
+                    </select>
+
+                </div>
+
+                <div class="graph-image">
+
+                    <img src="https://quickchart.io/chart?c={type:'line',data:{labels:['May1','May8','May15','May22','May29'],datasets:[{data:[500,1300,1700,2200,2700],fill:true}]}}">
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+            <div class="quick-actions">
+
+                <div class="action-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <span>add residents</span>
+
+                </div>
+
+
+                <div class="action-box">
+
+                    <i class="fa-regular fa-clipboard"></i>
+
+                    <span>new blotter</span>
+
+                </div>
+
+
+                <div class="action-box">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>add Households</span>
+
+                </div>
+
+
+                <div class="action-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <span>add events</span>
+
+                </div>
+
+
+                <div class="action-box">
+
+                    <i class="fa-regular fa-file-lines"></i>
+
+                    <span>view reports</span>
+
+                </div>
+
+
+                <div class="action-box">
+
+                    <i class="fa-regular fa-file"></i>
+
+                    <span>issue certificate</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <div class="footer">
+
+            <button class="home-btn">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </button>
+
+
+            <p>
+
+                @2024BarangayInformationSystem. All rights reserved.
+
+            </p>
+
+
+            <button class="logout-btn">
+
+                Sign-out
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
